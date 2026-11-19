@@ -1,7 +1,8 @@
-- 👋 Hi, I’m @p3310m4
-- 🧙 I’m the producer of the Elixir Wizards podcast.
-- 🌱 I’ve written some HTML in VS Code, but I'm not a software engineer.
-- 📫 How to reach me: palomapwrites@gmail.com
+- 👋 Hi, I’m @p3310m4!
+- 🧙 I'm the producer of the Elixir Wizards podcast.
+- 💻 I work on website development, content strategy, SEO/GEO, and user experience at SmartLogic.
+- 🛠️ I've been getting hands-on with HTML, SCSS, Jekyll, and GitHub. Still not a software engineer, but I'm learning!
+- 📫 Reach me at palomapwrites@gmail.com
 - 😄 Pronouns: she/her
 
 <!---
