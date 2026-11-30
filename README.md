@@ -1,8 +1,8 @@
 - 👋 Hi, I’m @p3310m4!
 - 🧙 I'm the producer of the Elixir Wizards podcast.
-- 💻 I work on website development, content strategy, SEO/GEO, and user experience at SmartLogic.
+- 💻 I work on website development, content strategy, SEO/GEO, and content production at SmartLogic.
 - 🛠️ I've been getting hands-on with HTML, SCSS, Jekyll, and GitHub. Still not a software engineer, but I'm learning!
-- 📫 Reach me at palomapwrites@gmail.com
+- 📫 Email my heart at palomapwrites@gmail.com
 - 😄 Pronouns: she/her
 
 <!---
